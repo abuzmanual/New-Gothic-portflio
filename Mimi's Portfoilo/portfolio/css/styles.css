@@ -1,0 +1,568 @@
+body {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: repeat;
+    background-image: url("../images/red_wallpaper.png")
+}   
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+html, body {
+    cursor: url('../images/cursor.png') 16 16, auto;
+}
+
+
+a, button, input[type="submit"] {
+    cursor: url('../images/cursor.png') 16 16, pointer;
+}
+
+.helloworld {
+    width: 480px;
+    height: 120px;
+    margin: 0 auto;
+    background-image: url(../images/about_me.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    text-align: center;
+
+    
+}
+
+.helloworld {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.helloworld h1 {
+    margin: 0;
+}
+
+footer {
+  position: relative;
+  width: 100%;
+}
+
+footer > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+footer p {
+  position: absolute;
+  right: 0;
+  top: 30%;
+  left: 0;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 0 12px;
+  font-size: clamp(16px, 2.5vw, 34px);
+  line-height: 1.2;
+  text-align: center;
+}
+
+footer .heartgems {
+  position: absolute;
+  top: 25%;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  background: none;
+}
+
+.heartgems img {
+  width: calc((100% - 40px) / 5);
+  max-width: 160px;
+  height: auto;
+}
+
+.myblog {
+    width: 840px;
+    height: 420px;
+    margin: auto;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../images/my_blog.png);
+    margin-top: 20px;
+
+}
+
+.projects-panel {
+  position: relative;
+}
+
+.projects-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.projects-content {
+  position: absolute;
+  inset: 0 25% 22%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  background: none;
+}
+
+.projects-content h1 {
+  margin: 4px 0;
+  font-size: clamp(30px, 4vw, 50px);
+  text-align: left;
+}
+
+.projects-content h2 {
+  margin: 4px 0;
+  font-size: clamp(24px, 2.6vw, 32px);
+  text-align: left;
+}
+
+.projects-content p {
+  margin: 4px 0;
+  padding: 2px 0;
+  font-size: clamp(17px, 1.7vw, 22px);
+  line-height: 1.2;
+  text-align: left;
+}
+
+.project-button {
+  align-self: center;
+  margin: 2px 0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: rgb(70, 7, 7);
+  border-color: rgb(0, 0, 0);
+  border-width: 2px;
+  border-style: solid;
+  font-size: clamp(15px, 1.6vw, 19px);
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .projects-content {
+    position: static;
+    padding: 16px 24px;
+  }
+}
+
+.work-panel {
+  position: relative;
+  width: 100%;
+  height: 50vw;
+  min-height: 420px;
+  box-sizing: border-box;
+  margin: 20px auto;
+}
+
+.work-panel > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.work-content {
+  position: relative;
+  width: 56%;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 104px 0 24px;
+  background: none;
+}
+
+.work-content h2 {
+  text-align: center;
+}
+
+.work-content p {
+  text-align: left;
+}
+
+.work-content p {
+  margin: 4px 0;
+  padding: 0;
+  font-size: clamp(14px, 1.4vw, 16px);
+  line-height: 1.2;
+}
+
+@media (max-width: 900px) {
+  .work-panel {
+    height: auto;
+    min-height: 0;
+    background: none;
+  }
+
+  .work-panel > img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .work-content {
+    width: 100%;
+    padding: 16px 24px;
+  }
+}
+
+div {
+    object-fit: cover;
+    margin: auto;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-image: url(../images/my_blog.png);
+    margin-top: 20px;
+}
+
+.myhobbys {
+    width: 720px;
+    height: 1140px;
+    margin: 0 auto;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../images/my_hobbys.png);
+    margin-top: 10px;
+  
+}
+
+h1 {
+    font-family: "Bokor", system-ui;
+    font-weight: 500;
+    font-style: italic;
+    color: rgb(209, 198, 185);
+    text-align: center;
+    font-size: 48px;
+}
+
+h2 {
+    font-family: "Bokor", system-ui;
+    font-weight: 500;
+    font-style: italic;
+    color: rgb(209, 198, 185);
+    text-align: center;
+}
+
+h3 {
+  width: min(100%, 260px);
+  height: 66px;
+  box-sizing: border-box;
+  margin: 80px auto 20px;
+  position: relative;
+  top: 40px;
+  padding: 16px;
+  display: grid;
+  place-items: center;
+  font-family: "Bokor", system-ui;
+  font-size: 24px;
+  font-weight: 500;
+  font-style: italic;
+  color: rgb(209, 198, 185);
+  text-align: center;
+}
+
+p {
+    font-family: "Bokor", system-ui;
+    font-weight: 500;
+    font-style: italic;
+    color: rgb(209, 198, 185);
+    text-align: center;
+    font-size: 24px;
+}
+
+div p {
+  font-size: 24px;
+  text-align: center;
+  padding: 48px 100px 24px;
+}
+
+.home-card,
+.blog-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  margin: 0;
+  padding: clamp(12px, 3vw, 40px);
+  background-image: url("../images/my_blog.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  text-align: center;
+}
+
+.home-card h1,
+.home-card h3,
+.blog-card h2 {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0 0 10px;
+  padding: 0;
+}
+
+.home-card h1 {
+  font-size: clamp(28px, 4vw, 48px);
+}
+
+.home-card h3 {
+  font-size: clamp(20px, 3.5vw, 40px);
+}
+
+.blog-card h2 {
+  font-size: clamp(20px, 3.5vw, 40px);
+}
+
+.blog-read-more {
+  display: inline-block;
+  margin: 4px 0 0;
+  font-size: clamp(15px, 2vw, 22px);
+}
+
+.home-card p,
+.blog-card p {
+  width: min(100%, 65ch);
+  margin: 0;
+  padding: 0;
+  font-size: clamp(14px, 2.6vw, 34px);
+  line-height: 1.35;
+}
+
+@media (max-width: 640px) {
+  .home-card,
+  .blog-card {
+    padding: 12px;
+  }
+}
+
+.myblog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  margin: 0;
+  padding: clamp(12px, 3vw, 40px);
+  background-size: 100% 100%;
+  text-align: center;
+}
+
+.myblog h1 {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 4vw, 48px);
+}
+
+.myblog p {
+  width: min(100%, 65ch);
+  margin: 0;
+  padding: 0;
+  font-size: clamp(14px, 2.6vw, 34px);
+  line-height: 1.35;
+}
+
+.myhobbys {
+  position: relative;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+.myhobbys-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.myhobbys-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: clamp(12px, 3vw, 40px);
+  background: none;
+  text-align: center;
+}
+
+.myhobbys-content h1,
+.myhobbys-content h2,
+.myhobbys-content p {
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.myhobbys-content h1 {
+  font-size: clamp(26px, 3.5vw, 42px);
+  width: min(62%, 75ch);
+  align-self: flex-end;
+}
+
+.myhobbys-content h2 {
+  font-size: clamp(20px, 3vw, 34px);
+}
+
+.myhobbys-content p {
+  width: min(100%, 34ch);
+  font-size: clamp(15px, 2.2vw, 28px);
+  line-height: 1.35;
+}
+
+.hobby-topic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(4px, 1vw, 12px);
+  width: min(62%, 75ch);
+  margin: 0;
+  background: none;
+}
+
+.hobby-topic:nth-of-type(1),
+.hobby-topic:nth-of-type(2) {
+  align-self: flex-end;
+}
+
+.hobby-topic:nth-of-type(3),
+.hobby-topic:nth-of-type(4),
+.hobby-topic:nth-of-type(5) {
+  width: min(56%, 65ch);
+  align-self: flex-start;
+}
+
+.hobby-topic:nth-of-type(5) {
+  width: min(48%, 65ch);
+}
+
+.hobby-topic:nth-of-type(3) {
+  transform: translateY(clamp(2rem, 7vw, 5rem));
+}
+
+@media (max-width: 640px) {
+  .myhobbys-content {
+    padding: 12px;
+  }
+}
+
+
+
+html {
+  scrollbar-color: rgb(93, 12, 12) #000000; 
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(70, 7, 7); 
+  border-radius: 6px; 
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: darkred; 
+}
+
+nav {
+  width: 1000px;
+  height: 50px;
+  margin: 0 auto;
+  background-image: url(../images/navagation.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  
+}
+
+a {
+  font-family: "Bokor", system-ui;
+  font-size: 30px;
+  font-weight: 500;
+  font-style: italic;
+  color: rgb(209, 198, 185);
+  text-align: center;
+  margin-left: 20px;
+}
+
+.heartgems {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 1080px;
+  height: auto;
+  margin: 20px auto;
+  background: none;
+}
+
+.cursor-sparkle {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  line-height: 1;
+  font-size: var(--sparkle-size);
+  text-shadow: 0 0 7px currentColor, 0 0 14px currentColor;
+  transform: translate(-50%, -50%);
+  animation: sparkle-drift 650ms ease-out forwards;
+}
+
+@keyframes sparkle-drift {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35) rotate(0deg);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--drift-x)), calc(-50% - 28px)) scale(1) rotate(90deg);
+  }
+}

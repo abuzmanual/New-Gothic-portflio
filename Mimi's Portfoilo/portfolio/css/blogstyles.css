@@ -1,0 +1,80 @@
+body {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: repeat;
+    background-image: url("../images/blackbg.png")
+}   
+
+html, body {
+    cursor: url('../images/cursor.png') 16 16, auto;
+}
+
+
+a, button, input[type="submit"] {
+    cursor: url('../images/cursor.png') 16 16, pointer;
+}
+
+.aboutme {
+    width: 480px;
+    height: 240px;
+    margin: 0 auto;
+    background-image: url(../images/about_me.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+}
+
+.myblog {
+    width: 840px;
+    height: 420px;
+    margin: auto;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../images/my_blog.png);
+    margin-top: 20px;
+
+}
+
+.myhobbys {
+    width: 720px;
+    height: 1140px;
+    margin: 0 auto;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../images/my_hobbys.png);
+    margin-top: 10px;
+  
+}
+
+h1 {
+    font-family: "Boker", system-ui;
+    font-weight: 400;
+    font-style: italic;
+}
+
+html {
+  scrollbar-color: rgb(93, 12, 12) #000000; 
+  scrollbar-width: auto;       
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000; 
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(70, 7, 7); 
+  border-radius: 6px; 
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: darkred; 
+}
+

@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  cursor: url("portfolio/images/cursor.png") 16 16, auto;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  padding: clamp(1rem, 4vw, 3rem);
+  place-items: center start;
+  background:
+    linear-gradient(rgba(38, 4, 12, 0.38), rgba(38, 4, 12, 0.68)),
+    url("palace.png") center / cover no-repeat;
+  color: #fff3d2;
+  font-family: "Bokor", Georgia, "Times New Roman", serif;
+}
+
+main {
+  position: relative;
+  z-index: 11;
+  width: min(100%, 24rem);
+  padding: 2.5rem 2rem;
+  background-image: url("redbackground.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 2.5rem rgba(0, 0, 0, 0.65);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 2rem;
+  color: #e8e6d8;
+  font-size: clamp(2rem, 8vw, 3rem);
+  letter-spacing: 0.12em;
+
+}
+
+button,
+.menu-link {
+  display: block;
+  width: 70%;
+  margin: 0.85rem auto 0;
+  padding: 0.45rem 0.6rem;
+  border: none;
+  
+  background: url("blackbg.png") center / cover no-repeat;
+  color: #fff3d2;
+  cursor: url("portfolio/images/cursor.png") 16 16, pointer;
+  font: inherit;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+
+
+.cursor-sparkle {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  line-height: 1;
+  font-size: var(--sparkle-size);
+  text-shadow: 0 0 7px currentColor, 0 0 14px currentColor;
+  transform: translate(-50%, -50%);
+  animation: sparkle-drift 650ms ease-out forwards;
+}
+
+.spider-decoration {
+  position: fixed;
+  right: clamp(0.75rem, 2vw, 2rem);
+  bottom: clamp(0.75rem, 2vw, 2rem);
+  width: clamp(8rem, 20vw, 16rem);
+  height: auto;
+  z-index: 5;
+  cursor: url("portfolio/images/cursor.png") 16 16, pointer;
+  transition: transform 180ms ease;
+}
+
+.spider-decoration:hover {
+  transform: scale(1.25);
+}
+
+.blood-decoration {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: clamp(12rem, 24vw, 22rem);
+  object-fit: fill;
+  filter: brightness(0.45);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.ghost-decoration {
+  position: fixed;
+  top: clamp(0.75rem, 2vw, 2rem);
+  right: clamp(0.75rem, 2vw, 2rem);
+  width: clamp(12rem, 24vw, 20rem);
+  height: auto;
+  z-index: 12;
+  cursor: url("portfolio/images/cursor.png") 16 16, pointer;
+  transition: transform 180ms ease;
+}
+
+.ghost-decoration:hover {
+  transform: scale(1.25);
+}
+
+@keyframes sparkle-drift {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35) rotate(0deg);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--drift-x)), calc(-50% - 28px)) scale(1) rotate(90deg);
+  }
+}
